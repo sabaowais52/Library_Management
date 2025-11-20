@@ -1,0 +1,13 @@
+com\library\service\impl\BookServiceImpl.class
+com\library\repository\BookRepository.class
+com\library\config\DataInitializer.class
+com\library\projection\BookAuthorProjection.class
+com\library\service\BookService.class
+com\library\repository\AuthorRepository.class
+com\library\LibraryManagementApplication.class
+com\library\entity\Author.class
+com\library\controller\BookController.class
+com\library\controller\HomeController.class
+com\library\entity\Book.class
+com\library\service\AuthorService.class
+com\library\service\impl\AuthorServiceImpl.class
